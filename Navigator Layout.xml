@@ -1,0 +1,39 @@
+<RTACModule>
+  <NavigatorLayout Name="VoltaGrid RTAC Axion 2241-2">
+    <Items>
+      <Item Name="Extensions" />
+      <Item Name="SEL_RTAC">
+        <Items>
+          <Item Name="Devices" IsFolder="true">
+            <Items>
+              <Item Name="SEL751_MODBUS" />
+              <Item Name="SE1_MODBUS" />
+              <Item Name="SEL2240_DO_1_ECAT" />
+              <Item Name="SEL2240_DI_1_ECAT" />
+              <Item Name="SEL2240_Coupler_1_ECAT" />
+            </Items>
+          </Item>
+          <Item Name="Tag Processor" />
+          <Item Name="Tags" />
+          <Item Name="System" IsFolder="true">
+            <Items>
+              <Item Name="Main Controller" />
+              <Item Name="System_Time_Control" />
+              <Item Name="SystemTags" />
+              <Item Name="Contact I/O" />
+            </Items>
+          </Item>
+          <Item Name="EtherCAT I/O Network" />
+          <Item Name="Access Points" IsFolder="true" />
+          <Item Name="Access Point Routers" IsFolder="true" />
+          <Item Name="User Logic" IsFolder="true">
+            <Items>
+              <Item Name="PWRPACT_FAT_TEMP" />
+            </Items>
+          </Item>
+          <Item Name="Virtual Tag Lists" IsFolder="true" />
+        </Items>
+      </Item>
+    </Items>
+  </NavigatorLayout>
+</RTACModule>
